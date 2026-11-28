@@ -125,14 +125,11 @@ workflows:
           filters:
             branches:
               only: master
-      #- deploy_prod_server:
-      #    filters:
-      #      branches:
-      #        only: master
       - deploy_staging:
           filters:
             branches:
               only: develop
+
   nightly:
     triggers:
       - schedule:
